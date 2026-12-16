@@ -3,4 +3,5 @@ exclude:
   - PRODUCT.md
   - DESIGN.md
   - og-card.html
+  - christmas/og-card.html
   - start-page.webp.json
